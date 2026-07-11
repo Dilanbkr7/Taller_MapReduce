@@ -1,0 +1,28 @@
+GUÍA RÁPIDA DE ENTREGA
+
+1. Abra Docker Desktop y espere hasta que indique que está ejecutándose.
+2. Abra CMD dentro de esta carpeta.
+3. Ejecute:
+   docker --version
+   docker compose version
+   docker compose down --remove-orphans
+   docker compose up --build
+4. Capture evidencia de:
+   - los 4 mappers ejecutados;
+   - el reducer y su resumen;
+   - el comando: type resultados_finales.txt;
+   - el comando: type errores.log;
+   - el repositorio publicado en GitHub.
+5. Entregue:
+   - informe PDF o Word con capturas y explicación;
+   - resultados_finales.txt;
+   - enlace del repositorio GitHub.
+
+COMANDOS PARA GITHUB
+
+git init
+git add .
+git commit -m "Taller MapReduce accesos fuera de horario"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/Taller_MapReduce_Apellido.git
+git push -u origin main

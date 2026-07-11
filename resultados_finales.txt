@@ -1,0 +1,67 @@
+RESULTADOS FINALES - ACCESOS FUERA DEL HORARIO LABORAL
+Horario permitido: 08:00:00 a 18:00:00
+
+RESUMEN POR USUARIO
+andrea 9
+bruno 6
+camila 9
+diego 8
+elena 8
+
+RESUMEN GLOBAL
+Total de accesos fuera de horario: 40
+Accesos de madrugada: 19
+Accesos de noche: 21
+Usuario(s) con más accesos: andrea, camila (9)
+
+DETALLE CRONOLÓGICO
+
+andrea:
+- 2026-07-01 07:10:00 (madrugada)
+- 2026-07-01 22:45:00 (noche)
+- 2026-07-02 23:10:00 (noche)
+- 2026-07-03 18:00:01 (noche)
+- 2026-07-04 04:40:00 (madrugada)
+- 2026-07-06 03:10:00 (madrugada)
+- 2026-07-06 20:40:00 (noche)
+- 2026-07-07 07:59:00 (madrugada)
+- 2026-07-08 23:25:00 (noche)
+
+bruno:
+- 2026-07-03 05:30:00 (madrugada)
+- 2026-07-03 20:20:00 (noche)
+- 2026-07-04 07:20:00 (madrugada)
+- 2026-07-05 18:45:00 (noche)
+- 2026-07-06 07:50:00 (madrugada)
+- 2026-07-08 02:00:00 (madrugada)
+
+camila:
+- 2026-07-01 06:55:00 (madrugada)
+- 2026-07-02 18:30:00 (noche)
+- 2026-07-03 07:45:00 (madrugada)
+- 2026-07-03 21:35:00 (noche)
+- 2026-07-05 02:25:00 (madrugada)
+- 2026-07-05 19:30:00 (noche)
+- 2026-07-06 22:15:00 (noche)
+- 2026-07-08 06:35:00 (madrugada)
+- 2026-07-08 20:05:00 (noche)
+
+diego:
+- 2026-07-02 01:15:00 (madrugada)
+- 2026-07-02 19:05:00 (noche)
+- 2026-07-04 18:10:00 (noche)
+- 2026-07-05 06:05:00 (madrugada)
+- 2026-07-05 23:59:59 (noche)
+- 2026-07-07 00:30:00 (madrugada)
+- 2026-07-07 18:20:00 (noche)
+- 2026-07-08 07:30:00 (madrugada)
+
+elena:
+- 2026-07-01 18:01:00 (noche)
+- 2026-07-02 07:59:59 (madrugada)
+- 2026-07-04 00:05:00 (madrugada)
+- 2026-07-04 22:00:00 (noche)
+- 2026-07-06 18:05:00 (noche)
+- 2026-07-07 05:50:00 (madrugada)
+- 2026-07-07 21:10:00 (noche)
+- 2026-07-08 18:50:00 (noche)

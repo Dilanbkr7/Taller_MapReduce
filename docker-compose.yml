@@ -1,0 +1,51 @@
+x-common: &common
+  build: .
+  image: taller-mapreduce-accesos:1.0
+  volumes:
+    - .:/app
+
+services:
+  preparador:
+    <<: *common
+    command: python split_entrada.py
+
+  mapper1:
+    <<: *common
+    command: python mapper.py splits/part_00.txt
+    depends_on:
+      preparador:
+        condition: service_completed_successfully
+
+  mapper2:
+    <<: *common
+    command: python mapper.py splits/part_01.txt
+    depends_on:
+      preparador:
+        condition: service_completed_successfully
+
+  mapper3:
+    <<: *common
+    command: python mapper.py splits/part_02.txt
+    depends_on:
+      preparador:
+        condition: service_completed_successfully
+
+  mapper4:
+    <<: *common
+    command: python mapper.py splits/part_03.txt
+    depends_on:
+      preparador:
+        condition: service_completed_successfully
+
+  reducer:
+    <<: *common
+    command: python reducer.py
+    depends_on:
+      mapper1:
+        condition: service_completed_successfully
+      mapper2:
+        condition: service_completed_successfully
+      mapper3:
+        condition: service_completed_successfully
+      mapper4:
+        condition: service_completed_successfully
